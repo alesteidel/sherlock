@@ -16,6 +16,7 @@ Instapaper
 Linktree
 Memrise
 ObservableHQ
+Odysee
 PCGamer
 Rarible
 Realmeye
