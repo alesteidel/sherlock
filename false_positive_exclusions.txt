@@ -3,24 +3,26 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Carbonmade
+Championat
 Chatujme.cz
-Chess
 Codecademy
 Codolio
+DMOJ
 Discord.bio
-Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 Hashnode
 Houzz
 Hubski
 Instapaper
+Itch.io
 Kongregate
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -35,12 +37,13 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
 fixya
 hunting
+igromania
 interpals
 mercadolivre
-opennet
 social.tchncs.de
